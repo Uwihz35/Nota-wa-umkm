@@ -1,0 +1,18 @@
+{
+  "name": "NotaWA UMKM — Booking & Nota WhatsApp",
+  "short_name": "NotaWA UMKM",
+  "description": "Booking dan nota WhatsApp untuk UMKM jasa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6f6",
+  "theme_color": "#0f766e",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

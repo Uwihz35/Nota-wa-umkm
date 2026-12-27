@@ -1,0 +1,38 @@
+PANDUAN PAKAI — NOTA WA UMKM
+Booking & Nota WhatsApp untuk UMKM Jasa
+
+1. MEMBUKA APLIKASI
+   - HP Android: unduh file nota-wa-umkm.html, lalu buka dengan Chrome (File Manager > Unduhan > ketuk file > Chrome).
+   - Laptop: klik dua kali file, atau seret ke jendela browser.
+   - Jika punya link demo, cukup buka link tersebut.
+
+2. ISI PROFIL USAHA (sekali saja)
+   - Buka menu "Profil".
+   - Isi nama usaha, kategori jasa, nomor WA usaha, alamat, dan catatan pembayaran (rekening / QRIS / e-wallet).
+   - Tersimpan otomatis dan muncul di setiap nota.
+
+3. BUAT ORDER / BOOKING
+   - Buka menu "Buat Order".
+   - Isi nama pelanggan, nomor WA (boleh 08..., otomatis diubah ke 628...), tanggal & jam layanan.
+   - Isi item layanan: nama layanan, qty, harga satuan. Tekan "Tambah Layanan" untuk baris baru.
+   - Isi diskon (opsional), catatan, dan status.
+   - Tekan "Simpan & Buat Nota".
+
+4. KIRIM NOTA
+   - Di menu "Nota": tekan "Kirim ke WhatsApp" untuk membuka chat pelanggan dengan nota yang sudah terformat.
+   - "Salin Teks Nota" untuk menempel manual.
+   - "Cetak / Simpan PDF" untuk mencetak atau menyimpan PDF (di HP pilih "Simpan sebagai PDF").
+
+5. DAFTAR ORDER & REKAP
+   - Menu "Daftar Order": cari pelanggan, filter status, tandai Lunas, ubah status, ubah, atau hapus order.
+   - Menu "Rekap": omzet lunas hari ini, omzet lunas bulan ini, tagihan belum lunas, total order.
+   - "Export CSV" untuk membuka rekap di Excel / Google Sheets. Lakukan rutin sebagai cadangan.
+
+6. CONTOH DATA & RESET
+   - "Isi Contoh Data" mengisi contoh usaha servis AC untuk mencoba atau demo.
+   - "Reset Semua Data" menghapus profil dan semua order di perangkat ini.
+
+CATATAN
+   - Data tersimpan di browser perangkat Anda (tidak dikirim ke server).
+   - Menghapus data browser / memakai mode penyamaran dapat menghilangkan data.
+   - Omzet dihitung berdasarkan tanggal layanan dari order berstatus Lunas.
